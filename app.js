@@ -3,6 +3,7 @@
   const VERIFIED_JOBS = Array.isArray(window.VERIFIED_JOBS) ? window.VERIFIED_JOBS : [];
   const STORAGE_JOBS_KEY = "soumen_portal_jobs_v2";
   const STORAGE_PROFILE_KEY = "soumen_portal_profile_v1";
+  const STORAGE_THEME_KEY = "soumen_portal_theme_v1";
 
   let jobs = loadJobs();
   let profile = loadProfile();
@@ -1102,7 +1103,37 @@ LinkedIn: ${profile.linkedin}`;
     });
   }
 
+  // ================= THEME TOGGLE (DARK / LIGHT) =================
+  function applyTheme(theme) {
+    const mode = theme === "light" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", mode);
+    const icon = $("#themeIcon");
+    const label = $("#themeLabel");
+    const btn = $("#themeToggle");
+    if (icon) icon.textContent = mode === "light" ? "🌙" : "☀️";
+    if (label) label.textContent = mode === "light" ? "Dark" : "Light";
+    if (btn) btn.setAttribute("aria-label", mode === "light" ? "Switch to dark mode" : "Switch to light mode");
+  }
+
+  function initTheme() {
+    let saved = "dark";
+    try {
+      saved = localStorage.getItem(STORAGE_THEME_KEY) || "dark";
+    } catch (_) {}
+    applyTheme(saved);
+    const btn = $("#themeToggle");
+    if (btn) {
+      btn.addEventListener("click", () => {
+        const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+        applyTheme(next);
+        try { localStorage.setItem(STORAGE_THEME_KEY, next); } catch (_) {}
+        showToast(next === "light" ? "☀️ Light mode enabled" : "🌙 Dark mode enabled");
+      });
+    }
+  }
+
   // ================= INIT =================
+  initTheme();
   initStarfield();
   initTypewriter();
   renderSocials();
