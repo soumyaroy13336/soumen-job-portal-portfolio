@@ -325,10 +325,35 @@
           </div>
         </div>
 
+        <!-- LinkedIn Live Search Hub -->
+        <div class="linkedin-hub">
+          <div class="linkedin-hub-head">
+            <span class="badge badge-linkedin">in</span>
+            <strong>LinkedIn Live Job Search Shortcuts</strong>
+            <span class="muted small">1-click filtered searches straight on LinkedIn (with Easy Apply)</span>
+          </div>
+          <div class="linkedin-hub-links">
+            <a href="https://www.linkedin.com/jobs/search/?keywords=%28%22HR%20Executive%22%20OR%20%22Payroll%20Executive%22%20OR%20%22HR%20Operations%22%29&location=Mumbai%2C%20Maharashtra%2C%20India&f_AL=true&f_TPR=r604800" target="_blank" rel="noopener noreferrer" class="li-chip">Mumbai HR &amp; Payroll (Easy Apply) ↗</a>
+            <a href="https://www.linkedin.com/jobs/search/?keywords=%28%22HR%20Executive%22%20OR%20%22Payroll%22%20OR%20%22Statutory%20Compliance%22%29&location=Kolkata%2C%20West%20Bengal%2C%20India&f_TPR=r604800" target="_blank" rel="noopener noreferrer" class="li-chip">Kolkata HR &amp; Payroll ↗</a>
+            <a href="https://www.linkedin.com/jobs/search/?keywords=%28%22Payroll%20Specialist%22%20OR%20%22HR%20Operations%22%29&location=India&f_WT=2&f_AL=true" target="_blank" rel="noopener noreferrer" class="li-chip">Remote HR Ops / Payroll ↗</a>
+            <a href="https://www.linkedin.com/jobs/search/?keywords=%28%22MIS%20Executive%22%20OR%20%22HR%20Analytics%22%29%20Excel&location=India&f_E=2%2C3&f_TPR=r604800" target="_blank" rel="noopener noreferrer" class="li-chip">MIS &amp; HR Analytics (Excel) ↗</a>
+            <a href="https://www.linkedin.com/jobs/search/?keywords=%28%22MERN%22%20OR%20%22React%20Developer%22%20OR%20%22Full%20Stack%20Developer%22%29&location=India&f_E=1%2C2&f_AL=true&f_TPR=r604800" target="_blank" rel="noopener noreferrer" class="li-chip">MERN / React Entry (Easy Apply) ↗</a>
+            <a href="https://www.linkedin.com/jobs/search/?keywords=%28%22Python%20Developer%22%20OR%20%22Data%20Analyst%22%29&location=India&f_E=1%2C2&f_AL=true&f_TPR=r604800" target="_blank" rel="noopener noreferrer" class="li-chip">Python / Data Analyst (Easy Apply) ↗</a>
+          </div>
+        </div>
+
         <!-- Filters & Search -->
         <div class="portal-controls">
           <input type="search" id="jobSearch" class="input" placeholder="Search job title, company, or location..." />
           <div class="control-group">
+            <select id="jobSourceFilter" class="select">
+              <option value="all">All Sources</option>
+              <option value="LinkedIn">LinkedIn (46)</option>
+              <option value="Official Email">Official HR Email (7)</option>
+              <option value="Naukri">Naukri</option>
+              <option value="Indeed">Indeed</option>
+              <option value="SimplyHired">SimplyHired</option>
+            </select>
             <select id="jobModeFilter" class="select">
               <option value="all">All Modes</option>
               <option value="email">Email CV (Gmail Draft)</option>
@@ -336,8 +361,8 @@
             </select>
             <select id="jobTrackFilter" class="select">
               <option value="all">All CV Tracks</option>
-              <option value="hr">HR &amp; Payroll (65)</option>
-              <option value="tech">Tech / Dev / Data (35)</option>
+              <option value="hr">HR &amp; Payroll (93)</option>
+              <option value="tech">Tech / Dev / Data (53)</option>
             </select>
             <select id="jobCityFilter" class="select">
               <option value="all">All Cities</option>
@@ -361,7 +386,7 @@
           </div>
           <div class="control-group">
             <button class="btn btn-outline btn-sm" id="toggleViewModeBtn" title="Switch between Cards and Compact Table">Table View</button>
-            <button class="btn btn-ghost btn-sm" id="reloadJobsBtn" title="Restore the 100 verified jobs">Reload 100</button>
+            <button class="btn btn-ghost btn-sm" id="reloadJobsBtn" title="Restore all 146 verified jobs">Reload 146</button>
             <button class="btn btn-ghost btn-sm" id="exportDataBtn">Export JSON</button>
             <label class="btn btn-ghost btn-sm file-label">
               Import JSON
