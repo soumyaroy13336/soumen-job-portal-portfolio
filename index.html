@@ -26,19 +26,26 @@
         <span class="brand-text">Soumen Jana</span>
       </a>
 
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav-right">
+        <nav class="nav-links" id="navLinks">
+          <a href="#home" data-nav="home" class="nav-link active">Home</a>
+          <a href="#about" data-nav="about" class="nav-link">About</a>
+          <a href="#projects" data-nav="projects" class="nav-link">Projects</a>
+          <a href="#resume" data-nav="resume" class="nav-link">Resume / CV</a>
+          <a href="#portal" data-nav="portal" class="nav-link nav-link-highlight">
+            <span class="pulse-dot"></span>Job Portal
+          </a>
+        </nav>
 
-      <nav class="nav-links" id="navLinks">
-        <a href="#home" data-nav="home" class="nav-link active">Home</a>
-        <a href="#about" data-nav="about" class="nav-link">About</a>
-        <a href="#projects" data-nav="projects" class="nav-link">Projects</a>
-        <a href="#resume" data-nav="resume" class="nav-link">Resume / CV</a>
-        <a href="#portal" data-nav="portal" class="nav-link nav-link-highlight">
-          <span class="pulse-dot"></span>Job Portal
-        </a>
-      </nav>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Toggle Dark / Light Mode">
+          <span class="theme-icon" id="themeIcon" aria-hidden="true">☀️</span>
+          <span class="theme-label" id="themeLabel">Light</span>
+        </button>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
