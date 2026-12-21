@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soumen Jana | Portfolio, CV & Personal Job Portal</title>
+  <meta name="description" content="Personal portfolio, dual CV (HR & Payroll + MCA Developer), and 1-click personal job application portal for Soumen Jana." />
+  <meta property="og:title" content="Soumen Jana | Portfolio & Job Portal" />
+  <meta property="og:description" content="HR & Payroll Specialist at Rotostat Services (Manpower Group) and MCA Graduate with full-stack & ML skills." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://soumenjana.netlify.app/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle animated starfield canvas -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand" data-nav="home">
+        <span class="brand-badge">SJ</span>
+        <span class="brand-text">Soumen Jana</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" data-nav="home" class="nav-link active">Home</a>
+        <a href="#about" data-nav="about" class="nav-link">About</a>
+        <a href="#projects" data-nav="projects" class="nav-link">Projects</a>
+        <a href="#resume" data-nav="resume" class="nav-link">Resume / CV</a>
+        <a href="#portal" data-nav="portal" class="nav-link nav-link-highlight">
+          <span class="pulse-dot"></span>Job Portal
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- ==================== HOME VIEW ==================== -->
+    <section id="view-home" class="view active">
+      <div class="container hero">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span>Hi There!</span>
+            <span class="wave" aria-hidden="true">👋</span>
+            <span class="pill-available">Open to Opportunities</span>
+          </div>
+          <h1 class="hero-title">
+            I'M <span class="accent-gradient">SOUMEN JANA</span>
+          </h1>
+          <div class="typewriter-line">
+            <span id="typewriterText"></span><span class="cursor">|</span>
+          </div>
+          <p class="hero-subtitle">
+            Combining real-world <strong>HR Administration, Payroll &amp; Labour Compliance</strong> experience at
+            <strong>Rotostat Services (Manpower Group)</strong> with an <strong>MCA degree</strong> and hands-on skills in
+            <strong>Full-Stack Development, Advanced Excel, &amp; Machine Learning</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#portal" class="btn btn-primary" data-nav="portal">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Open Job Portal (1-Click Apply)
+            </a>
+            <a href="#resume" class="btn btn-outline" data-nav="resume">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              View / Print CVs
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-pill">
+              <strong>HR Admin</strong>
+              <span>Jan 2025 – Present</span>
+            </div>
+            <div class="stat-pill">
+              <strong>MCA 7.93</strong>
+              <span>Adamas Univ. 2024</span>
+            </div>
+            <div class="stat-pill">
+              <strong>BCA 9.23</strong>
+              <span>GIST Haldia 2022</span>
+            </div>
+            <div class="stat-pill">
+              <strong>2 CVs</strong>
+              <span>HR &amp; Tech Ready</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-glow"></div>
+            <div class="avatar-monogram">SJ</div>
+            <h3>Soumen Jana</h3>
+            <p class="profile-role">HR Administrator &amp; MCA Graduate</p>
+            <div class="profile-meta">
+              <div><span>📍</span> Mumbai / Nandigram, WB</div>
+              <div><span>📞</span> +91 8116902713</div>
+              <div><span>✉️</span> soumyaroy13336@gmail.com</div>
+            </div>
+            <div class="profile-tags">
+              <span>Payroll</span>
+              <span>Compliance</span>
+              <span>Excel</span>
+              <span>MERN</span>
+              <span>Python</span>
+            </div>
+            <button class="btn btn-primary btn-sm btn-full" data-nav="portal">Quick Apply Center →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Intro Section -->
+      <div class="container section-block">
+        <div class="dual-grid">
+          <div class="glass-card">
+            <h2>Let Me <span class="accent">Introduce</span> Myself</h2>
+            <p>
+              I started my journey with a strong passion for computer applications, earning a
+              <strong class="accent">BCA (9.23 CGPA)</strong> from Global Institute of Science &amp; Technology, Haldia,
+              followed by an <strong class="accent">MCA (7.93 CGPA)</strong> from Adamas University, Kolkata.
+            </p>
+            <p>
+              Today, I work as an <strong class="accent">HR Administrator</strong> at
+              <strong>Rotostat Services Pvt Ltd – Manpower Group (Mumbai)</strong>, handling employee databases,
+              payroll verification, attendance tracking, and labour law compliance with precision.
+            </p>
+            <p>
+              On the technical side, I enjoy building web platforms using
+              <strong class="accent">React, Next.js, Node.js, Express, Python,</strong> and applying
+              <strong class="accent">Machine Learning &amp; Data Analysis</strong> to solve practical problems.
+            </p>
+          </div>
+
+          <div class="glass-card quick-portal-card">
+            <h2>Personal <span class="accent">Job Portal</span> Workflow</h2>
+            <ul class="workflow-list">
+              <li>
+                <span class="step-num">1</span>
+                <div>
+                  <strong>Add or pick a job</strong>
+                  <p>Save openings with either an HR email or an online application form link.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Email CV in 1 Click</strong>
+                  <p>Opens a ready-to-send Gmail draft to HR with your tailored cover letter &amp; chosen CV track.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div>
+                  <strong>Auto-Fill Forms in 1 Click</strong>
+                  <p>Use the draggable <em>Soumen Auto-Fill</em> bookmarklet on external forms or copy fields instantly.</p>
+                </div>
+              </li>
+            </ul>
+            <a href="#portal" class="btn btn-outline btn-sm" data-nav="portal">Launch Job Portal →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Strip -->
+      <div class="container section-block center-block">
+        <h2>Find Me <span class="accent">On</span></h2>
+        <p class="muted">Feel free to connect with me for HR, Payroll, Operations, or Software opportunities.</p>
+        <div class="social-row" id="homeSocialRow"></div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT VIEW ==================== -->
+    <section id="view-about" class="view">
+      <div class="container section-block">
+        <div class="section-header">
+          <h1>Know Who <span class="accent">I Am</span></h1>
+          <p class="muted">HR Operations professional with strong MCA &amp; software development roots.</p>
+        </div>
+
+        <div class="dual-grid">
+          <div class="glass-card">
+            <h3>Personal Snapshot</h3>
+            <p>
+              Hi, I'm <strong class="accent">Soumen Jana</strong> from <strong>Nandigram, West Bengal</strong>,
+              currently working in <strong>Mumbai</strong> as an HR Administrator at
+              <strong>Rotostat Services Pvt Ltd – Manpower Group</strong>.
+            </p>
+            <p class="quote-box">“Strive to build systems and processes that make a difference!” <span>— Soumen</span></p>
+            <h4 class="sub-heading">Apart from work, I enjoy:</h4>
+            <ul class="hobby-list" id="hobbyList"></ul>
+          </div>
+
+          <div class="glass-card">
+            <h3>Work <span class="accent">Experience</span></h3>
+            <div id="experienceList"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="container section-block">
+        <div class="section-header">
+          <h2>Academic <span class="accent">Background</span></h2>
+        </div>
+        <div class="education-grid" id="educationGrid"></div>
+      </div>
+
+      <!-- Skills -->
+      <div class="container section-block">
+        <div class="section-header">
+          <h2>Professional <span class="accent">Skillset</span></h2>
+          <div class="chip-tabs" id="skillTabs">
+            <button class="chip-tab active" data-skill-tab="hr">HR &amp; Payroll</button>
+            <button class="chip-tab" data-skill-tab="tech">Tech &amp; Dev</button>
+            <button class="chip-tab" data-skill-tab="tools">Tools &amp; Platforms</button>
+          </div>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+
+      <!-- Certifications & Languages -->
+      <div class="container section-block">
+        <div class="dual-grid">
+          <div class="glass-card">
+            <h2>Certifications &amp; <span class="accent">Workshops</span></h2>
+            <ul class="cert-list" id="certList"></ul>
+          </div>
+          <div class="glass-card">
+            <h2>Languages <span class="accent">Known</span></h2>
+            <div id="langList" class="lang-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS VIEW ==================== -->
+    <section id="view-projects" class="view">
+      <div class="container section-block">
+        <div class="section-header">
+          <h1>My Recent <span class="accent">Projects</span></h1>
+          <p class="muted">Real academic &amp; personal projects pulled directly from my CVs (with verified links).</p>
+          <div class="chip-tabs" id="projectFilters">
+            <button class="chip-tab active" data-proj-filter="All">All</button>
+            <button class="chip-tab" data-proj-filter="Full Stack">Full Stack</button>
+            <button class="chip-tab" data-proj-filter="AI / ML">AI / ML</button>
+            <button class="chip-tab" data-proj-filter="Web App">Web App</button>
+            <button class="chip-tab" data-proj-filter="Frontend">Frontend</button>
+          </div>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME / DUAL CV VIEW ==================== -->
+    <section id="view-resume" class="view">
+      <div class="container section-block">
+        <div class="section-header no-print">
+          <h1>Interactive <span class="accent">Resume / CV</span></h1>
+          <p class="muted">Switch between your HR &amp; Payroll CV and your Technical / MCA Developer CV — print or save either as a crisp PDF.</p>
+          <div class="cv-toolbar">
+            <div class="chip-tabs" id="cvSwitcher">
+              <button class="chip-tab active" data-cv-track="hr">HR &amp; Payroll CV (2025)</button>
+              <button class="chip-tab" data-cv-track="tech">Tech / MCA Developer CV</button>
+            </div>
+            <button class="btn btn-primary btn-sm" id="printCvBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              Print / Save as PDF
+            </button>
+          </div>
+        </div>
+
+        <!-- Printable A4 Resume Sheet -->
+        <article class="cv-paper" id="cvPaper" aria-label="Printable Resume"></article>
+      </div>
+    </section>
+
+    <!-- ==================== JOB PORTAL VIEW ==================== -->
+    <section id="view-portal" class="view">
+      <div class="container section-block">
+        <div class="section-header portal-header">
+          <div>
+            <h1>Personal <span class="accent">Job Portal</span></h1>
+            <p class="muted">1-Click Gmail drafts for HR emails + 1-Click Auto-Fill for online application forms. Saved locally in your browser.</p>
+          </div>
+          <div class="portal-top-actions">
+            <button class="btn btn-primary btn-sm" id="openAddJobBtn">+ Add New Job</button>
+            <button class="btn btn-outline btn-sm" id="openProfileModalBtn">Edit Auto-Fill Profile</button>
+            <button class="btn btn-outline btn-sm" id="openDemoFormBtn">Test Auto-Fill Form</button>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="portal-stats" id="portalStats"></div>
+
+        <!-- Bookmarklet & Email Info Banner -->
+        <div class="bookmarklet-banner">
+          <div class="bookmarklet-info">
+            <span class="badge badge-purple">Browser Auto-Fill Tool</span>
+            <h3>One-Click Form Auto-Fill on <em>Any</em> External Site</h3>
+            <p>
+              Because browsers block websites from directly typing into another domain's tab for security, drag this button to your
+              <strong>Bookmarks Bar</strong> once. Whenever you open a job form (Google Forms, Naukri, Internshala, Greenhouse, Lever, etc.),
+              just click the bookmark to auto-fill your details!
+            </p>
+          </div>
+          <div class="bookmarklet-actions">
+            <a id="bookmarkletLink" class="bookmarklet-drag" href="#" title="Drag me to your Bookmarks Bar!">⚡ Soumen Auto-Fill</a>
+            <button class="btn btn-outline btn-sm" id="copyBookmarkletBtn">Copy Script</button>
+          </div>
+        </div>
+
+        <!-- Filters & Search -->
+        <div class="portal-controls">
+          <input type="search" id="jobSearch" class="input" placeholder="Search job title, company, or location..." />
+          <div class="control-group">
+            <select id="jobModeFilter" class="select">
+              <option value="all">All Modes</option>
+              <option value="email">Email CV (Gmail Draft)</option>
+              <option value="form">Form Fillup (Auto-Fill)</option>
+            </select>
+            <select id="jobTrackFilter" class="select">
+              <option value="all">All CV Tracks</option>
+              <option value="hr">HR &amp; Payroll (65)</option>
+              <option value="tech">Tech / Dev / Data (35)</option>
+            </select>
+            <select id="jobCityFilter" class="select">
+              <option value="all">All Cities</option>
+              <option value="mumbai">Mumbai / Navi Mumbai</option>
+              <option value="kolkata">Kolkata</option>
+              <option value="bengaluru">Bengaluru</option>
+              <option value="pune">Pune</option>
+              <option value="hyderabad">Hyderabad</option>
+              <option value="chennai">Chennai</option>
+              <option value="ncr">Delhi / Noida / Gurugram</option>
+              <option value="remote">Remote / Hybrid</option>
+            </select>
+            <select id="jobStatusFilter" class="select">
+              <option value="all">All Statuses</option>
+              <option value="Saved">Saved</option>
+              <option value="Draft Ready">Draft Ready</option>
+              <option value="Applied">Applied</option>
+              <option value="Interview">Interview</option>
+              <option value="Rejected">Rejected</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <button class="btn btn-outline btn-sm" id="toggleViewModeBtn" title="Switch between Cards and Compact Table">Table View</button>
+            <button class="btn btn-ghost btn-sm" id="reloadJobsBtn" title="Restore the 100 verified jobs">Reload 100</button>
+            <button class="btn btn-ghost btn-sm" id="exportDataBtn">Export JSON</button>
+            <label class="btn btn-ghost btn-sm file-label">
+              Import JSON
+              <input type="file" id="importDataInput" accept="application/json" hidden />
+            </label>
+          </div>
+        </div>
+
+        <div id="jobsCountBar" class="jobs-count-bar muted small"></div>
+
+        <!-- Job Cards Grid -->
+        <div class="jobs-grid" id="jobsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <div>Designed &amp; Upgraded for <strong>Soumen Jana</strong></div>
+      <div class="muted">Copyright © 2026 SJ · Portfolio &amp; Personal Job Portal</div>
+      <div class="footer-socials" id="footerSocialRow"></div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- Add / Edit Job Modal -->
+  <div class="modal-backdrop" id="jobModal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="jobModalTitle">Add New Job</h3>
+        <button class="modal-close" data-close="jobModal" aria-label="Close">×</button>
+      </div>
+      <form id="jobForm" class="form-grid">
+        <input type="hidden" id="jobId" />
+        <label class="field">
+          <span>Job Title *</span>
+          <input type="text" id="jobTitleInput" required placeholder="e.g. HR Executive / Payroll Specialist" />
+        </label>
+        <label class="field">
+          <span>Company *</span>
+          <input type="text" id="jobCompanyInput" required placeholder="e.g. TCS / ManpowerGroup" />
+        </label>
+        <label class="field">
+          <span>Location</span>
+          <input type="text" id="jobLocationInput" placeholder="e.g. Mumbai / Remote" />
+        </label>
+        <label class="field">
+          <span>Salary / CTC</span>
+          <input type="text" id="jobSalaryInput" placeholder="e.g. ₹4L – ₹6L PA" />
+        </label>
+        <label class="field">
+          <span>Application Type *</span>
+          <select id="jobModeInput">
+            <option value="email">Email CV to HR (Gmail Draft)</option>
+            <option value="form">Online Form Fillup (Auto-Fill)</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Which CV to Use? *</span>
+          <select id="jobTrackInput">
+            <option value="hr">HR &amp; Payroll CV</option>
+            <option value="tech">Tech / MCA Developer CV</option>
+          </select>
+        </label>
+        <label class="field field-full" id="hrEmailField">
+          <span>HR Email Address</span>
+          <input type="email" id="jobHrEmailInput" placeholder="e.g. hr@company.com" />
+        </label>
+        <label class="field field-full" id="applyUrlField">
+          <span>Application Form URL</span>
+          <input type="url" id="jobApplyUrlInput" placeholder="https://forms.google.com/... or job link" />
+        </label>
+        <label class="field field-full">
+          <span>Notes / Job Description Highlights</span>
+          <textarea id="jobNotesInput" rows="3" placeholder="Any skills to mention, referral name, deadline..."></textarea>
+        </label>
+        <div class="modal-actions field-full">
+          <button type="button" class="btn btn-outline" data-close="jobModal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Job</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Auto-Fill Profile Editor Modal -->
+  <div class="modal-backdrop" id="profileModal" hidden>
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <h3>Auto-Fill Profile (Used for Forms &amp; Email Drafts)</h3>
+        <button class="modal-close" data-close="profileModal" aria-label="Close">×</button>
+      </div>
+      <form id="profileForm" class="form-grid">
+        <label class="field"><span>Full Name</span><input type="text" id="pfName" /></label>
+        <label class="field"><span>Email</span><input type="email" id="pfEmail" /></label>
+        <label class="field"><span>Phone Number</span><input type="text" id="pfPhone" /></label>
+        <label class="field"><span>Home Location</span><input type="text" id="pfLocation" /></label>
+        <label class="field"><span>Current Work City</span><input type="text" id="pfWorkCity" /></label>
+        <label class="field"><span>Current Company</span><input type="text" id="pfCompany" /></label>
+        <label class="field"><span>Current Role</span><input type="text" id="pfRole" /></label>
+        <label class="field"><span>Notice Period</span><input type="text" id="pfNotice" /></label>
+        <label class="field"><span>Expected CTC</span><input type="text" id="pfCtc" /></label>
+        <label class="field"><span>Experience Summary</span><input type="text" id="pfExp" /></label>
+        <label class="field"><span>LinkedIn URL</span><input type="url" id="pfLinkedin" /></label>
+        <label class="field"><span>GitHub URL</span><input type="url" id="pfGithub" /></label>
+        <label class="field field-full"><span>Portfolio URL</span><input type="url" id="pfPortfolio" /></label>
+        <label class="field field-full"><span>HR Summary (for HR Gmail Drafts)</span><textarea id="pfSummaryHR" rows="3"></textarea></label>
+        <label class="field field-full"><span>Tech Summary (for Developer Gmail Drafts)</span><textarea id="pfSummaryTech" rows="3"></textarea></label>
+        <div class="modal-actions field-full">
+          <button type="button" class="btn btn-outline" id="resetProfileBtn">Reset Defaults</button>
+          <button type="submit" class="btn btn-primary">Save &amp; Update Bookmarklet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Apply Kit / Auto-Fill Preview Modal -->
+  <div class="modal-backdrop" id="applyKitModal" hidden>
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <h3 id="applyKitTitle">1-Click Apply Kit</h3>
+        <button class="modal-close" data-close="applyKitModal" aria-label="Close">×</button>
+      </div>
+      <div id="applyKitBody"></div>
+    </div>
+  </div>
+
+  <!-- Built-in Demo Application Form Modal (Live Auto-Fill test) -->
+  <div class="modal-backdrop" id="demoFormModal" hidden>
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <h3>Test Form — Live 1-Click Auto-Fill</h3>
+        <button class="modal-close" data-close="demoFormModal" aria-label="Close">×</button>
+      </div>
+      <p class="muted small">Click <strong>Auto-Fill Now</strong> below to watch every field fill instantly from your saved profile.</p>
+      <div class="demo-bar">
+        <button type="button" class="btn btn-primary btn-sm" id="runDemoAutofillBtn">⚡ Auto-Fill Now</button>
+        <button type="button" class="btn btn-outline btn-sm" id="clearDemoFormBtn">Clear Form</button>
+      </div>
+      <form id="demoApplyForm" class="form-grid">
+        <label class="field"><span>Full Name</span><input type="text" name="full_name" placeholder="Name..." /></label>
+        <label class="field"><span>Email Address</span><input type="email" name="email" placeholder="Email..." /></label>
+        <label class="field"><span>Phone / Mobile</span><input type="tel" name="phone" placeholder="Phone..." /></label>
+        <label class="field"><span>Current Location</span><input type="text" name="location" placeholder="City..." /></label>
+        <label class="field"><span>Current Company</span><input type="text" name="current_company" placeholder="Company..." /></label>
+        <label class="field"><span>Current Designation</span><input type="text" name="current_role" placeholder="Role..." /></label>
+        <label class="field"><span>Notice Period</span><input type="text" name="notice_period" placeholder="Notice..." /></label>
+        <label class="field"><span>Expected CTC</span><input type="text" name="expected_ctc" placeholder="CTC..." /></label>
+        <label class="field"><span>LinkedIn Profile</span><input type="url" name="linkedin" placeholder="https://linkedin.com/..." /></label>
+        <label class="field"><span>GitHub / Portfolio</span><input type="url" name="portfolio" placeholder="https://..." /></label>
+        <label class="field field-full"><span>Cover Note / Why Should We Hire You?</span><textarea name="cover_letter" rows="4" placeholder="Your pitch..."></textarea></label>
+        <div class="modal-actions field-full">
+          <button type="button" class="btn btn-outline" data-close="demoFormModal">Close</button>
+          <button type="submit" class="btn btn-primary">Simulate Submit</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="jobs-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
