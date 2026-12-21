@@ -12,6 +12,8 @@ window.VERIFIED_JOBS = (function () {
     `https://in.indeed.com/jobs?q=${encodeURIComponent(q)}&l=${encodeURIComponent(l || "India")}`;
   const sh = (q, l) =>
     `https://www.simplyhired.co.in/search?q=${encodeURIComponent(q)}&l=${encodeURIComponent(l || "India")}`;
+  const li = (q, l) =>
+    `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=${encodeURIComponent(l || "India")}`;
   const today = "2026-12-21";
 
   const list = [
@@ -1134,6 +1136,516 @@ window.VERIFIED_JOBS = (function () {
       salary: "As per norms",
       source: "Naukri",
       notes: "Fresher AI developer trainee program."
+    },
+
+    // ================= LINKEDIN JOBS: HR, PAYROLL, COMPLIANCE & ANALYTICS (28) =================
+    {
+      title: "Payroll Executive",
+      company: "Convergence IT Services",
+      location: "Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Convergence IT Services Payroll Executive", "Mumbai, Maharashtra, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Monthly payroll cycles, PF/ESI/PT statutory compliance & payroll MIS."
+    },
+    {
+      title: "Payroll Officer / HR Operations Executive",
+      company: "Beacon Trusteeship Limited",
+      location: "Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Beacon Trusteeship Payroll HR Operations", "Mumbai, Maharashtra, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Internal payroll administration, employee records & HR audit support."
+    },
+    {
+      title: "Payroll Executive",
+      company: "Sisco Research Laboratories (SRL)",
+      location: "Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Sisco Research Laboratories Payroll Executive", "Mumbai, Maharashtra, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Wage/salary administration, attendance systems & reimbursements."
+    },
+    {
+      title: "Payroll & HR Operations Coordinator",
+      company: "Colgate-Palmolive (India)",
+      location: "Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Colgate-Palmolive Payroll HR Operations", "Mumbai, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Third-party payroll inputs, vendor coordination & employee lifecycle."
+    },
+    {
+      title: "Payroll Executive",
+      company: "Talentcorp Solutions Pvt Ltd",
+      location: "Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Talentcorp Solutions Payroll Executive", "Mumbai, Maharashtra, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Multi-client payroll processing & statutory calculation sheets."
+    },
+    {
+      title: "Payroll Coordinator / Executive",
+      company: "Sky Elevator",
+      location: "Andheri East, Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Sky Elevator Payroll Coordinator", "Mumbai, Maharashtra, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Time office management, shift/leave tracking & payroll inputs."
+    },
+    {
+      title: "Payroll Executive",
+      company: "R K Mumbai Realtors",
+      location: "Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("R K Mumbai Realtors Payroll Executive", "Mumbai, Maharashtra, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Payroll calculation, incentives, HR databases & admin support."
+    },
+    {
+      title: "Analyst – Tax (Payroll Services & Compliance)",
+      company: "EY (Ernst & Young)",
+      location: "Kolkata",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("EY Analyst Payroll Compliance", "Kolkata, West Bengal, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Big-4 payroll operations & statutory compliance (PF, ESI, TDS) in Kolkata!"
+    },
+    {
+      title: "Associate / Senior Associate – Payroll",
+      company: "Xerox",
+      location: "Kolkata",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Xerox Payroll Associate", "Kolkata, West Bengal, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Multinational payroll operations, input validation & query resolution."
+    },
+    {
+      title: "HR Executive",
+      company: "N.K. Chopra Group of Companies",
+      location: "Kolkata",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("N.K. Chopra Group HR Executive", "Kolkata, West Bengal, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Generalist HR duties & employee lifecycle management."
+    },
+    {
+      title: "HR Operations Executive",
+      company: "Stellaspire",
+      location: "Kolkata",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Stellaspire HR Operations Executive", "Kolkata, West Bengal, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Employee data management, HR documentation & ops support."
+    },
+    {
+      title: "HR Generalist",
+      company: "Astute Outsourcing Services Pvt Ltd",
+      location: "Kolkata",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Astute Outsourcing Services HR Generalist", "Kolkata, West Bengal, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Onboarding, grievance handling, compliance & HR admin."
+    },
+    {
+      title: "HR / Admin Recruitment Associate",
+      company: "Bajaj Life Care",
+      location: "Salt Lake, Kolkata",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Bajaj Life Care HR Admin Associate", "Kolkata, West Bengal, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Full-cycle recruitment & admin support in Salt Lake."
+    },
+    {
+      title: "Manager – Payroll & Compliance Outsourcing",
+      company: "Digital Aptech",
+      location: "Kolkata (Hybrid / Remote)",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Digital Aptech Payroll Compliance", "Kolkata, West Bengal, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Enterprise payroll accounts & compliance operations."
+    },
+    {
+      title: "Manager – HR (Recruitment & Operations)",
+      company: "ITC Limited",
+      location: "Kolkata",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("ITC Limited HR Operations", "Kolkata, West Bengal, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Premier Kolkata conglomerate HR ops & recruitment."
+    },
+    {
+      title: "Specialist - HR Operations",
+      company: "Accelya",
+      location: "Pune",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Accelya Specialist HR Operations", "Pune, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Global HR operations & employee data lifecycle."
+    },
+    {
+      title: "Payroll Associate II (Operations)",
+      company: "UKG (Ultimate Kronos Group)",
+      location: "Pune",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("UKG Payroll Associate", "Pune, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Top HR & payroll software product company."
+    },
+    {
+      title: "Process Specialist - HR & Payroll Services",
+      company: "Nexdigm",
+      location: "Pune",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Nexdigm HR Payroll Services", "Pune, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Multi-entity HR & payroll outsourcing specialist."
+    },
+    {
+      title: "Oracle HCM / Payroll & Benefits Specialist",
+      company: "PwC Acceleration Center India",
+      location: "Bengaluru / Pune",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("PwC Payroll Benefits Specialist", "Bengaluru, Karnataka, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Big-4 HCM & payroll consulting center."
+    },
+    {
+      title: "Talent & HR Operations Specialist",
+      company: "PhonePe",
+      location: "Bengaluru",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("PhonePe HR Operations", "Bengaluru, Karnataka, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Fintech People Ops & talent operations in Bengaluru."
+    },
+    {
+      title: "SAP Payroll Specialist",
+      company: "Cognizant",
+      location: "Bengaluru / Pune",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Cognizant SAP Payroll", "India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Large-scale payroll systems & operations."
+    },
+    {
+      title: "MIS Executive – Learning & Development",
+      company: "CRISIL Limited",
+      location: "Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("CRISIL MIS Executive", "Mumbai, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Advanced Excel, dashboards & L&D MIS reporting."
+    },
+    {
+      title: "MIS Executive (Excel & Operations Reporting)",
+      company: "Shriram Finance Limited",
+      location: "Ahmedabad / Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Shriram Finance MIS Executive", "India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Sales & operations reporting with Advanced Excel."
+    },
+    {
+      title: "Deputy Manager – HR Analytics",
+      company: "Sterling & Wilson Renewable Energy",
+      location: "Navi Mumbai / Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Sterling and Wilson HR Analytics", "Mumbai, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Great bridge role between HR ops & MCA analytics skills."
+    },
+    {
+      title: "Senior Executive – Compensation & HR Analytics",
+      company: "IGT Solutions",
+      location: "Gurugram",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("IGT Solutions HR Analytics", "Gurugram, Haryana, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Compensation, payroll data & HR analytics."
+    },
+    {
+      title: "Senior Executive – HR Analytics",
+      company: "Tribeca Developers",
+      location: "Mumbai",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Tribeca Developers HR Analytics", "Mumbai, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Mumbai real estate HR dashboards & workforce data."
+    },
+    {
+      title: "Senior Executive – HR (PMS & Analytics)",
+      company: "Hetero",
+      location: "Hyderabad",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Hetero HR Analytics", "Hyderabad, Telangana, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Performance management & HR analytics."
+    },
+    {
+      title: "HR Associate – Analytics (Hybrid)",
+      company: "Rudder Analytics",
+      location: "Pune (Hybrid)",
+      mode: "form",
+      cvTrack: "hr",
+      applyUrl: li("Rudder Analytics HR", "Pune, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Analytics-focused HR role in Pune."
+    },
+
+    // ================= LINKEDIN JOBS: MERN, REACT, PYTHON, AI/ML & DATA (18) =================
+    {
+      title: "Junior Full-Stack Developer",
+      company: "Becton Dickinson (BD)",
+      location: "Gurugram",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Becton Dickinson Junior Full Stack Developer", "Gurugram, Haryana, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Global med-tech company junior full-stack opening."
+    },
+    {
+      title: "Junior MERN Stack Developer",
+      company: "BrainSightAI",
+      location: "Bengaluru",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("BrainSightAI MERN Developer", "Bengaluru, Karnataka, India"),
+      salary: "Startup package",
+      source: "LinkedIn",
+      notes: "AI healthcare startup — frontend-focused MERN stack."
+    },
+    {
+      title: "Junior React Developer",
+      company: "SVF / hoichoi",
+      location: "Kolkata",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("hoichoi SVF React Developer", "Kolkata, West Bengal, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Top Bengali streaming platform tech team in Kolkata!"
+    },
+    {
+      title: "Junior MERN Stack Developer",
+      company: "Compumatrix Technologies",
+      location: "Pune",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Compumatrix Technologies MERN Developer", "Pune, Maharashtra, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Entry-level MERN engineering role."
+    },
+    {
+      title: "Junior React Developer",
+      company: "Aabasoft",
+      location: "Kochi",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Aabasoft Junior React Developer", "Kochi, Kerala, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Junior React.js frontend developer."
+    },
+    {
+      title: "MERN Stack Developer (Junior/Associate)",
+      company: "Shunya Ekai Technologies",
+      location: "Gurugram",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Shunya Ekai Technologies MERN", "Gurugram, Haryana, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Associate full-stack MERN role."
+    },
+    {
+      title: "MERN Stack Developer (AI-Enabled Apps)",
+      company: "nCircle Tech Pvt Ltd",
+      location: "Pune",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("nCircle Tech MERN Developer", "Pune, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Full-stack MERN + AI integration."
+    },
+    {
+      title: "Junior MERN Stack Developer",
+      company: "Future Profilez",
+      location: "Jaipur / Remote",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Future Profilez MERN Developer", "India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Junior MERN stack opening."
+    },
+    {
+      title: "Junior Python Developer / SDE",
+      company: "Sciative Solutions",
+      location: "Navi Mumbai",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Sciative Solutions Python Developer", "Navi Mumbai, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "AI pricing SaaS firm in Navi Mumbai — great fit!"
+    },
+    {
+      title: "AI/ML Computational Science Associate (0–2 yrs)",
+      company: "Accenture",
+      location: "Hyderabad",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Accenture AI ML Computational Science Associate", "Hyderabad, Telangana, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "0–2 yrs entry-level AI/ML associate role."
+    },
+    {
+      title: "Junior Data Analyst",
+      company: "CSB Bank",
+      location: "Thane / Mumbai",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("CSB Bank Junior Data Analyst", "Mumbai, Maharashtra, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Banking data analysis near Mumbai — Excel/SQL/Python."
+    },
+    {
+      title: "Junior AI Engineer",
+      company: "LRR Technologies",
+      location: "Hyderabad",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("LRR Technologies Junior AI Engineer", "Hyderabad, Telangana, India"),
+      salary: "As per norms",
+      source: "LinkedIn",
+      notes: "Early-career AI developer opening."
+    },
+    {
+      title: "Software Developer Intern (Python / Full-Stack)",
+      company: "Nestack Technologies Pvt Ltd",
+      location: "Hyderabad",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Nestack Technologies Python Developer", "Hyderabad, Telangana, India"),
+      salary: "Stipend / Package",
+      source: "LinkedIn",
+      notes: "Python & full-stack software role."
+    },
+    {
+      title: "Junior Machine Learning Engineer",
+      company: "QuickHyre AI",
+      location: "Remote / India",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("QuickHyre AI Machine Learning Engineer", "India"),
+      salary: "Remote package",
+      source: "LinkedIn",
+      notes: "Remote junior ML engineering role."
+    },
+    {
+      title: "AI Engineer (R&D)",
+      company: "Siemens Healthineers",
+      location: "Bengaluru",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Siemens Healthineers AI Engineer", "Bengaluru, Karnataka, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Healthcare AI R&D — matches your CNN/Image Processing background."
+    },
+    {
+      title: "Jr. Data Analyst",
+      company: "Veracity Software",
+      location: "Remote / India",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Veracity Software Data Analyst", "India"),
+      salary: "Remote package",
+      source: "LinkedIn",
+      notes: "Remote junior data analyst opening."
+    },
+    {
+      title: "Python Developer (0–2 Years)",
+      company: "Novisync Solutions India Pvt Ltd",
+      location: "Bengaluru",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Novisync Solutions Python Developer", "Bengaluru, Karnataka, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "0–2 yrs Python backend & REST APIs."
+    },
+    {
+      title: "SDE Backend - Python (1–3 Years)",
+      company: "Infinite Locus",
+      location: "Gurugram",
+      mode: "form",
+      cvTrack: "tech",
+      applyUrl: li("Infinite Locus Python Backend", "Gurugram, Haryana, India"),
+      salary: "Competitive",
+      source: "LinkedIn",
+      notes: "Python backend engineering role."
     }
   ];
 
