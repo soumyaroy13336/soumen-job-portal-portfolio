@@ -1317,3 +1317,273 @@ a { color: inherit; text-decoration: none; }
     border-radius: 0 !important;
   }
 }
+
+/* ================= THEME TOGGLE BUTTON ================= */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.44rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.theme-toggle:hover {
+  border-color: var(--border-hover);
+  background: rgba(192, 132, 252, 0.16);
+}
+
+.theme-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+@media (max-width: 700px) {
+  .theme-label { display: none; }
+  .theme-toggle { padding: 0.45rem 0.6rem; }
+}
+
+/* ================= LIGHT MODE THEME ================= */
+body, .navbar, .footer, .glass-card, .project-card, .job-card, .stat-pill,
+.pstat-card, .edu-card, .skill-tile, .profile-card, .modal-card, .input,
+.select, .status-select, .social-btn {
+  transition: background-color 0.25s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+[data-theme="light"] {
+  --bg: #f6f4ff;
+  --bg-elevated: #ffffff;
+  --surface: rgba(255, 255, 255, 0.94);
+  --surface-strong: #ffffff;
+  --border: rgba(109, 40, 217, 0.16);
+  --border-hover: rgba(109, 40, 217, 0.45);
+  --text: #1e1b4b;
+  --muted: #475569;
+  --accent: #7c3aed;
+  --accent-strong: #6d28d9;
+  --accent-2: #4f46e5;
+  --success: #059669;
+  --warning: #d97706;
+  --danger: #dc2626;
+  --info: #0284c7;
+  --shadow: 0 14px 36px rgba(30, 27, 75, 0.1);
+}
+
+[data-theme="light"] body {
+  background: radial-gradient(circle at 12% 10%, rgba(124, 58, 237, 0.09), transparent 40%),
+              radial-gradient(circle at 88% 20%, rgba(79, 70, 229, 0.08), transparent 38%),
+              linear-gradient(180deg, #f8f7ff 0%, #f1f0fb 55%, #f8f7ff 100%);
+}
+
+[data-theme="light"] #starfield {
+  opacity: 0;
+}
+
+[data-theme="light"] .navbar {
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom-color: rgba(109, 40, 217, 0.14);
+  box-shadow: 0 4px 20px rgba(30, 27, 75, 0.05);
+}
+
+[data-theme="light"] .nav-links {
+  background: transparent;
+}
+
+@media (max-width: 700px) {
+  [data-theme="light"] .nav-links {
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 12px 24px rgba(30, 27, 75, 0.1);
+  }
+}
+
+[data-theme="light"] .nav-link:hover,
+[data-theme="light"] .nav-link.active {
+  color: #4c1d95;
+  background: rgba(124, 58, 237, 0.12);
+}
+
+[data-theme="light"] .nav-link-highlight {
+  color: #fff;
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+  border-color: transparent;
+}
+
+[data-theme="light"] .theme-toggle {
+  background: #f3efff;
+  color: #3b0764;
+  border-color: rgba(109, 40, 217, 0.25);
+}
+
+[data-theme="light"] .theme-toggle:hover {
+  background: #e9d5ff;
+}
+
+[data-theme="light"] .accent-gradient {
+  background: linear-gradient(95deg, #6d28d9 0%, #7c3aed 50%, #4338ca 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+[data-theme="light"] .typewriter-line { color: #4c1d95; }
+[data-theme="light"] .stat-pill strong,
+[data-theme="light"] .exp-item h4,
+[data-theme="light"] .jobs-table strong { color: #0f172a !important; }
+
+[data-theme="light"] .profile-meta,
+[data-theme="light"] .job-notes,
+[data-theme="light"] .hobby-list li,
+[data-theme="light"] .cert-list li,
+[data-theme="light"] .kit-field {
+  background: #f5f3ff;
+  border-color: rgba(109, 40, 217, 0.14);
+  color: #334155;
+}
+
+[data-theme="light"] .profile-tags span,
+[data-theme="light"] .tech-tags span {
+  background: #ede9fe;
+  border-color: rgba(109, 40, 217, 0.2);
+  color: #5b21b6;
+}
+
+[data-theme="light"] .quote-box {
+  background: #f5f3ff;
+  color: #4c1d95;
+}
+
+[data-theme="light"] .sub-heading { color: #4c1d95; }
+
+[data-theme="light"] .btn-outline {
+  background: #ffffff;
+  color: #1e1b4b;
+  border-color: rgba(109, 40, 217, 0.28);
+}
+
+[data-theme="light"] .btn-outline:hover {
+  background: #f3efff;
+}
+
+[data-theme="light"] .btn-ghost {
+  color: #475569;
+  border-color: rgba(30, 27, 75, 0.16);
+}
+
+[data-theme="light"] .btn-ghost:hover {
+  color: #1e1b4b;
+  background: #f1f5f9;
+}
+
+[data-theme="light"] .chip-tab {
+  background: #ffffff;
+  color: #475569;
+}
+
+[data-theme="light"] .chip-tab.active,
+[data-theme="light"] .chip-tab:hover {
+  background: linear-gradient(135deg, var(--accent-strong), var(--accent-2));
+  border-color: transparent;
+  color: #fff;
+}
+
+[data-theme="light"] .badge-purple { background: #f3e8ff; color: #6b21a8; border-color: #d8b4fe; }
+[data-theme="light"] .badge-blue   { background: #e0f2fe; color: #0369a1; border-color: #7dd3fc; }
+[data-theme="light"] .badge-green  { background: #d1fae5; color: #047857; border-color: #6ee7b7; }
+[data-theme="light"] .badge-amber  { background: #fef3c7; color: #b45309; border-color: #fcd34d; }
+[data-theme="light"] .badge-source { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+
+[data-theme="light"] .lang-bar { background: #e2e8f0; }
+
+[data-theme="light"] .bookmarklet-banner {
+  background: linear-gradient(135deg, #f3e8ff, #e0e7ff);
+  border-color: rgba(109, 40, 217, 0.3);
+}
+
+[data-theme="light"] .bookmarklet-info p { color: #312e81; }
+
+[data-theme="light"] .input,
+[data-theme="light"] .select,
+[data-theme="light"] .status-select,
+[data-theme="light"] .field input,
+[data-theme="light"] .field select,
+[data-theme="light"] .field textarea {
+  background: #ffffff;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .jobs-table th {
+  background: #f1f0fb;
+  color: #334155;
+}
+
+[data-theme="light"] .jobs-table td {
+  border-bottom-color: rgba(30, 27, 75, 0.08);
+}
+
+[data-theme="light"] .jobs-table tr:hover td {
+  background: #f5f3ff;
+}
+
+[data-theme="light"] .job-footer-row {
+  border-top-color: rgba(30, 27, 75, 0.1);
+}
+
+[data-theme="light"] .modal-backdrop {
+  background: rgba(15, 23, 42, 0.45);
+}
+
+[data-theme="light"] .modal-card {
+  background: #ffffff;
+  color: #1e1b4b;
+  border-color: rgba(109, 40, 217, 0.25);
+}
+
+[data-theme="light"] .modal-close {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+[data-theme="light"] .email-preview-box {
+  background: #f8fafc;
+  color: #1e293b;
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .toast {
+  background: #1e1b4b;
+  color: #ffffff;
+}
+
+[data-theme="light"] .footer {
+  background: rgba(255, 255, 255, 0.92);
+  border-top-color: rgba(109, 40, 217, 0.14);
+}
+
+[data-theme="light"] .social-btn:hover {
+  color: #ffffff;
+}
+
+[data-theme="light"] .cv-paper {
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 16px 40px rgba(30, 27, 75, 0.12);
+}
+
+[data-theme="light"] .step-num {
+  color: #ffffff;
+}
+
