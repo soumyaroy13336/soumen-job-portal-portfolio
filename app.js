@@ -1,7 +1,7 @@
 (function () {
   const DATA = window.PORTFOLIO_DATA;
   const VERIFIED_JOBS = Array.isArray(window.VERIFIED_JOBS) ? window.VERIFIED_JOBS : [];
-  const STORAGE_JOBS_KEY = "soumen_portal_jobs_v2";
+  const STORAGE_JOBS_KEY = "soumen_portal_jobs_v3";
   const STORAGE_PROFILE_KEY = "soumen_portal_profile_v1";
   const STORAGE_THEME_KEY = "soumen_portal_theme_v1";
 
@@ -603,11 +603,13 @@ LinkedIn: ${profile.linkedin}`;
 
   function getFilteredJobs() {
     const q = ($("#jobSearch").value || "").trim().toLowerCase();
+    const source = $("#jobSourceFilter") ? $("#jobSourceFilter").value : "all";
     const mode = $("#jobModeFilter").value;
     const track = $("#jobTrackFilter").value;
     const city = $("#jobCityFilter") ? $("#jobCityFilter").value : "all";
     const status = $("#jobStatusFilter").value;
     return jobs.filter((j) => {
+      if (source !== "all" && !(j.source || "").toLowerCase().includes(source.toLowerCase())) return false;
       if (mode !== "all" && j.mode !== mode) return false;
       if (track !== "all" && j.cvTrack !== track) return false;
       if (!matchCity(j.location, city)) return false;
@@ -708,7 +710,8 @@ LinkedIn: ${profile.linkedin}`;
           j.cvTrack === "hr"
             ? `<span class="badge badge-green">HR CV</span>`
             : `<span class="badge badge-amber">Tech CV</span>`;
-        const sourceBadge = j.source ? `<span class="badge badge-source">${esc(j.source)}</span>` : "";
+        const sourceClass = j.source === "LinkedIn" ? "badge-source-li" : "badge-source";
+        const sourceBadge = j.source ? `<span class="badge ${sourceClass}">${esc(j.source)}</span>` : "";
 
         return `
         <article class="job-card" data-job-id="${esc(j.id)}">
@@ -990,7 +993,7 @@ LinkedIn: ${profile.linkedin}`;
       showToast("Profile reset to defaults from your CVs.");
     });
 
-    ["#jobSearch", "#jobModeFilter", "#jobTrackFilter", "#jobCityFilter", "#jobStatusFilter"].forEach((sel) => {
+    ["#jobSearch", "#jobSourceFilter", "#jobModeFilter", "#jobTrackFilter", "#jobCityFilter", "#jobStatusFilter"].forEach((sel) => {
       const el = $(sel);
       if (el) {
         el.addEventListener("input", renderJobs);
@@ -1010,11 +1013,12 @@ LinkedIn: ${profile.linkedin}`;
     const reloadBtn = $("#reloadJobsBtn");
     if (reloadBtn) {
       reloadBtn.addEventListener("click", () => {
-        if (confirm("Reload all 100 verified jobs? (Your statuses will reset unless you exported a JSON backup first.)")) {
+        const total = VERIFIED_JOBS.length || DATA.starterJobs.length;
+        if (confirm(`Reload all ${total} verified jobs? (Your statuses will reset unless you exported a JSON backup first.)`)) {
           jobs = (VERIFIED_JOBS.length ? VERIFIED_JOBS : DATA.starterJobs).map((j) => ({ ...j }));
           saveJobs();
           renderJobs();
-          showToast("Reloaded 100 verified jobs!");
+          showToast(`Reloaded ${total} verified jobs!`);
         }
       });
     }
