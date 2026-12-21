@@ -1587,3 +1587,88 @@ body, .navbar, .footer, .glass-card, .project-card, .job-card, .stat-pill,
   color: #ffffff;
 }
 
+/* ================= LINKEDIN QUICK SEARCH HUB ================= */
+.linkedin-hub {
+  background: linear-gradient(135deg, rgba(10, 102, 194, 0.16), rgba(30, 58, 138, 0.14));
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.linkedin-hub-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.94rem;
+}
+
+.badge-linkedin {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: #0a66c2;
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.85rem;
+  font-family: "Inter", sans-serif;
+}
+
+.linkedin-hub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.li-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(10, 102, 194, 0.2);
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  color: #e0f2fe;
+  font-size: 0.81rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.li-chip:hover {
+  background: #0a66c2;
+  border-color: #0a66c2;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.badge-source-li {
+  background: rgba(10, 102, 194, 0.28);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+}
+
+[data-theme="light"] .linkedin-hub {
+  background: linear-gradient(135deg, #eff6ff, #e0f2fe);
+  border-color: rgba(10, 102, 194, 0.28);
+}
+
+[data-theme="light"] .li-chip {
+  background: #ffffff;
+  color: #0a66c2;
+  border-color: rgba(10, 102, 194, 0.3);
+}
+
+[data-theme="light"] .li-chip:hover {
+  background: #0a66c2;
+  color: #ffffff;
+}
+
+[data-theme="light"] .badge-source-li {
+  background: #e0f2fe;
+  color: #075985;
+  border-color: #7dd3fc;
+}
+
