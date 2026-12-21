@@ -3,6 +3,7 @@
 A modern personal portfolio, printable dual CV (**HR & Payroll** + **MCA / Full-Stack Developer**), and 1-click personal job application portal built for **Soumen Jana**.
 
 ## Features
+- **Dark / Light Mode Toggle** — Switch effortlessly between dark space mode and crisp light mode from the navbar (preference saved in `localStorage`).
 - **Portfolio (`Home`, `About`, `Projects`)** — Real experience (HR Administrator at Rotostat Services Pvt Ltd – Manpower Group, Mumbai), academics (MCA & BCA), dual skill tabs, certifications, languages, and verified GitHub projects.
 - **Dual Printable CV (`Resume / CV`)** — Toggle between **HR & Payroll CV (2025)** and **Tech / MCA Developer CV** with crisp A4 **Print / Save as PDF** formatting.
 - **Personal Job Portal (`Job Portal`)**
